@@ -1,14 +1,91 @@
 {
   "meta": {
-    "generatedAt": "2026-08-27"
+    "generatedAt": "2026-12-07"
   },
   "items": [
+    {
+      "id": "src-site-scenario-hosting",
+      "title": "SRC-Site — SRC シナリオの投稿・配布サイトと SRC#Web 連携",
+      "date": "2026-10",
+      "category": "project",
+      "attribution": "maintainer",
+      "featured": true,
+      "summary": "SRC のシナリオを投稿・配布し、ブラウザ版 SRC#Web でインストール不要で遊べるようにするサイト。AI エージェントを活用して開発している。",
+      "tech": ["TypeScript", "Cloudflare", "SRC#Web"],
+      "evidence": [
+        { "kind": "repository", "url": "https://github.com/7474/SRC-Site" }
+      ]
+    },
+    {
+      "id": "barcode-battler2-simulator-web",
+      "title": "BarcodeBattler2-Simulator-Web — バーコードバトラーIIの非公式ブラウザシミュレータ",
+      "date": "2026-10",
+      "category": "project",
+      "attribution": "derived",
+      "upstream": "finalfighter/BarcodeBattler2-Simulator",
+      "featured": true,
+      "summary": "ActionScript 製の参照実装(MIT)を元に、ブラウザで動作するシミュレータとして TypeScript で再構築した。元作品の画像・音声は使用していない。",
+      "tech": ["TypeScript", "Cloudflare Workers"],
+      "evidence": [
+        { "kind": "repository", "url": "https://github.com/7474/BarcodeBattler2-Simulator-Web" }
+      ]
+    },
+    {
+      "id": "dynamic-conlang-generator",
+      "title": "dynamic-conlang-generator — 架空言語の辞書管理 CLI・静的サイト生成",
+      "date": "2026-09",
+      "category": "project",
+      "attribution": "maintainer",
+      "featured": true,
+      "summary": "物語制作向けの架空言語を JSON 辞書として育てるための、依存ゼロ・決定的な CLI と静的辞書サイト生成ツール。語生成・語源追跡・整合性検証などを備える。",
+      "tech": ["Python"],
+      "evidence": [
+        { "kind": "repository", "url": "https://github.com/7474/dynamic-conlang-generator" }
+      ]
+    },
+    {
+      "id": "cut-in-killer",
+      "title": "Cut-in Killer — 駅ホームを舞台にしたカジュアル Web ゲーム",
+      "date": "2026-01",
+      "category": "project",
+      "attribution": "maintainer",
+      "summary": "割り込みするモブを排除し、行儀の良いモブの退出を助けるスマートフォン向けの Web ゲーム。GitHub Pages で公開している。",
+      "tech": ["JavaScript", "GitHub Pages"],
+      "evidence": [
+        { "kind": "repository", "url": "https://github.com/7474/cut-in-killer" }
+      ]
+    },
+    {
+      "id": "article-vb-to-csharp-browser",
+      "title": "Visual BasicのプログラムのC#移植版がブラウザで動いていた",
+      "date": "2026-10",
+      "category": "article",
+      "attribution": "author",
+      "summary": "SRC# を Blazor WebAssembly でブラウザ上で動作させた経緯と所感をまとめた記事。",
+      "tech": ["C#", "Blazor WebAssembly"],
+      "evidence": [
+        { "kind": "blog", "url": "https://koudenpa.hatenablog.com/entry/2026/10/26/075958" }
+      ]
+    },
+    {
+      "id": "article-openai-batch-api-24h",
+      "title": "OpenAI Batch APIを実際に使って分かった「24時間」の問題",
+      "date": "2026-10",
+      "category": "article",
+      "attribution": "author",
+      "summary": "OpenAI Batch API を実際に利用して分かった、処理完了時間の「24時間」に関する挙動と注意点を整理した記事。",
+      "tech": ["OpenAI API"],
+      "evidence": [
+        { "kind": "blog", "url": "https://koudenpa.hatenablog.com/entry/2026/10/02/095033" }
+      ]
+    },
     {
       "id": "src-sharp-simulation-rpg-construction",
       "title": "SRC# — Simulation RPG Construction の C# .NET 移植",
       "date": "2026-02",
       "category": "project",
       "attribution": "author",
+      "featured": true,
       "summary": "2000年代の VB 製シミュレーション RPG エンジン「SRC」を C#/.NET へ移植する長期プロジェクト。v0.1〜v0.5 まで継続的にリリースし、コアライブラリ・Windows Forms・Blazor WebAssembly など複数コンポーネントを実装した。",
       "tech": ["C#", ".NET 8", ".NET Standard 2.1", "Windows Forms", "Blazor WebAssembly", "Docker", "GitHub Actions"],
       "evidence": [
