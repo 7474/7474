@@ -28,7 +28,8 @@
           "kind": "release",
           "url": "https://github.com/7474/SRC/releases/tag/v0.5.0"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "src-gh-agentic-workflows-adoption",
@@ -69,7 +70,8 @@
           "kind": "release",
           "url": "https://github.com/7474/gh-aw-compile-action/releases/tag/v1"
         }
-      ]
+      ],
+      "featured": true
     },
     {
       "id": "nantonbai",
